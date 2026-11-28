@@ -2142,8 +2142,8 @@ def get_location_rules(player, world):
             lambda state: state.has("Public Pool Ticket", player)
                           and has_textbox(state, player, world, "Public Pool"),
         "Chatsanity - Mom Gull (TT)":
-            lambda state: state.has("Turbine Town Ticket", player)
-                          and has_textbox(state, player, world, "Turbine Town"),
+            lambda state: state.has("Public Pool Ticket", player)
+                          and has_textbox(state, player, world, "Public Pool"),
         "Chatsanity - Monty":
             lambda state: state.has("Bathhouse Ticket", player)
                           and has_textbox(state, player, world, "Bathhouse"),
