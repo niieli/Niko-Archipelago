@@ -1769,7 +1769,8 @@ def get_location_rules(player, world):
                           and can_swim(state, player, world),
         "Chatsanity - Carrot":
             lambda state: (state.has("Hairball City Ticket", player)
-                          and has_textbox(state, player, world, "Hairball City"))
+                          and has_textbox(state, player, world, "Hairball City")
+                          and can_swim(state, player, world, True))
                           or (state.has("Party Invitation", player)
                               and has_textbox(state, player, world, "Home")),
         "Chatsanity - Clint":
@@ -1898,7 +1899,8 @@ def get_location_rules(player, world):
                               and has_textbox(state, player, world, "Home")),
         "Chatsanity - Frog of Destruction":
             lambda state: state.has("Hairball City Ticket", player)
-                          and has_textbox(state, player, world, "Hairball City"),
+                          and has_textbox(state, player, world, "Hairball City")
+                          and can_swim(state, player, world, True),
         "Chatsanity - Frogtective":
             lambda state: (state.has("Public Pool Ticket", player)
                           and has_textbox(state, player, world, "Public Pool"))
