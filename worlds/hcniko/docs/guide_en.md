@@ -4,13 +4,13 @@
 
 - [Here Comes Niko!](https://store.steampowered.com/app/925950/Here_Comes_Niko/) (Steam)
 - [Here Comes Niko! Randomizer Mod](https://github.com/niieli/NikoArchipelagoMod/releases/latest)
-- [BepInEx 5.4.23.3 (Unity Mono x64)](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.3)
+- [BepInEx 5.4.23.3 (Windows x64)](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.3)
 
 ## Installation
 
 ### Install BepInEx
 
-1. Download [BepInEx 5.4.23.3 (Unity Mono x64)](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.3)
+1. Download [BepInEx 5.4.23.3 (Windows x64)](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.3) (regardless of whether you are on Windows or Linux)
 2. Extract the contents of the BepInEx .zip file into your Here Comes Niko! game directory:
    - Default Steam path: `C:\Program Files (x86)\Steam\steamapps\common\Here Comes Niko`
    - Otherwise, right click Here Comes Niko! in your Steam Library, then Manage and Browse local files
